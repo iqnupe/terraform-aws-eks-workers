@@ -1,0 +1,4 @@
+version: 0.18.4
+tag: 0.18.4
+source: cloudposse/terraform-aws-eks-workers
+registry: https://registry.terraform.io/modules/cloudposse/eks-workers/aws/0.18.4
